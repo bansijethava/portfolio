@@ -94,7 +94,7 @@ export default function Skills() {
                             )}
                           </div>
                           <div className="min-w-0">
-                            <h4 className="text-[15px] sm:text-lg font-bold text-[#111827] dark:text-white tracking-tight whitespace-nowrap">
+                            <h4 className="text-[15px] sm:text-lg font-bold text-[#111827] dark:text-white tracking-tight break-words">
                               {skill.name}
                             </h4>
                           </div>
@@ -115,7 +115,7 @@ export default function Skills() {
                           {skill.keyTopics.map((topic, i) => (
                             <span
                               key={i}
-                              className="text-[11px] sm:text-xs px-2.5 py-1 rounded-lg bg-[#FAFAFA] dark:bg-[#141B2D] border border-[#F3F4F6] dark:border-white/[0.08] text-[#1F2937] dark:text-slate-100 font-medium flex items-center gap-1.5 whitespace-nowrap hover:dark:border-[#FF6B6B]/30 transition-colors"
+                              className="text-[11px] sm:text-xs px-2.5 py-1 rounded-lg bg-[#FAFAFA] dark:bg-[#141B2D] border border-[#F3F4F6] dark:border-white/[0.08] text-[#1F2937] dark:text-slate-100 font-medium inline-flex items-center gap-1.5 sm:whitespace-nowrap hover:dark:border-[#FF6B6B]/30 transition-colors"
                             >
                               <CheckCircle2 className="w-3 h-3 text-[#FF5757] dark:text-[#FF8080] flex-shrink-0" />
                               <span>{topic}</span>

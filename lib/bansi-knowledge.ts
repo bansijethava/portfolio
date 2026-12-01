@@ -66,10 +66,18 @@ export const BANSI_KNOWLEDGE: BansiProfile = {
     projectsNote:
       "Her projects section is still growing. New projects will be added here as she builds and completes them. Stay tuned! 🚀",
     experienceNote:
-      "Her professional experience information has not been added to the portfolio yet.",
+      "Bansi was selected as a Google Student Ambassador for Semester 2 of 2026 at AVPTI GTU College, Rajkot, supporting campus developer community learning and collaboration.",
     certificationsNote:
-      "Her certifications and courses have not been added to the portfolio yet.",
+      "Bansi is selected as a Google Student Ambassador (2026 Semester 2) and holds verified credentials including the SCOPE E-Quiz on English Skill Enhancement (90% passing score, Govt. of Gujarat), Code-2-Web at Technoplanet 2025, Google Developer Groups Build with AI 2026, and Web Frontier Technical Hackathon.",
   },
+};
+
+export const GOOGLE_STUDENT_AMBASSADOR_INFO = {
+  title: "Google Student Ambassador",
+  cohort: "2026 — Semester 2",
+  institution: "AVPTI GTU College, Rajkot, Gujarat",
+  summary:
+    "Bansi Jethava was selected as a Google Student Ambassador for Semester 2 of 2026, representing AVPTI GTU College, Rajkot to mentor peers and foster a collaborative developer community.",
 };
 
 export const DEVELOPER_INFO = {

@@ -147,7 +147,7 @@ export default function Projects() {
 
               {/* Learning Focus Tag & GitHub Link */}
               <div className="mt-6 sm:mt-7 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
-                <div className="inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-full bg-[#FFF5F5] dark:bg-[#141B2D] border border-[#FFE6E4] dark:border-[#FF6B6B]/30 text-xs font-semibold text-[#FF5757] dark:text-[#FF8080] text-center whitespace-nowrap">
+                <div className="inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-full bg-[#FFF5F5] dark:bg-[#141B2D] border border-[#FFE6E4] dark:border-[#FF6B6B]/30 text-xs font-semibold text-[#FF5757] dark:text-[#FF8080] text-center sm:whitespace-nowrap max-w-full">
                   <span className="w-2 h-2 rounded-full bg-[#FF5757] animate-pulse flex-shrink-0" />
                   <span>Upcoming: C repos &amp; Web projects</span>
                 </div>

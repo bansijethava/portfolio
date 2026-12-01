@@ -156,7 +156,7 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
         {/* LHS: Brand Name */}
         <Link
-          href="#home"
+          href="/#home"
           className="select-none group p-0 bg-transparent border-0 shadow-none"
           aria-label="Bansi Jethava - Home"
         >

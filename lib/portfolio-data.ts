@@ -66,6 +66,8 @@ export interface CertificateItem {
   supporters: string[];
   signatories: { name: string; designation: string }[];
   imagePath?: string;
+  journeyUrl?: string;
+  journeyLabel?: string;
 }
 
 export interface EducationEntry {
@@ -491,9 +493,136 @@ export const journeyStages: JourneyStage[] = [
   },
 ];
 
+export interface GoogleStudentAmbassadorData {
+  title: string;
+  badge: string;
+  semesterLabel: string;
+  year: string;
+  institution: string;
+  summary: string;
+  highlights: {
+    step: string;
+    title: string;
+    description: string;
+  }[];
+  responsibilities: string[];
+  visionQuote: string;
+}
+
+export const googleStudentAmbassadorData: GoogleStudentAmbassadorData = {
+  title: "Google Student Ambassador",
+  badge: "2026 • Semester 2",
+  semesterLabel: "Semester 2, 2026",
+  year: "2026",
+  institution: "AVPTI GTU College, Rajkot, Gujarat",
+  summary:
+    "Selected as a Google Student Ambassador for 2026 (Semester 2), representing AVPTI GTU College, Rajkot. Dedicated to fostering a vibrant student developer community, sharing practical resources on modern web technologies and Google tools, and empowering peers to learn and build together.",
+  highlights: [
+    {
+      step: "01",
+      title: "Selected as Google Student Ambassador",
+      description:
+        "Chosen for the 2026 Semester 2 cohort to serve as a campus bridge between Google developer initiatives and fellow Computer Engineering students at AVPTI GTU College, Rajkot.",
+    },
+    {
+      step: "02",
+      title: "Peer Learning & Collaborative Sessions",
+      description:
+        "Organizing beginner-friendly discussions, study sessions, and collaborative workshops focused on programming fundamentals, modern web development, and AI-assisted learning.",
+    },
+    {
+      step: "03",
+      title: "Empowering Student Builders",
+      description:
+        "Helping classmates discover developer resources, community events, hackathons, and hands-on coding workflows so more students feel confident building their first real projects.",
+    },
+    {
+      step: "04",
+      title: "Growing Technical Leadership",
+      description:
+        "Combining Diploma Computer Engineering coursework (C, Python, Data Structures & Algorithms, SQL) with leadership, public communication, and community mentorship.",
+    },
+  ],
+  responsibilities: [
+    "Campus Community Leadership",
+    "Peer Technical Mentorship",
+    "Developer Event Advocacy",
+    "Web & AI Tooling Workshops",
+  ],
+  visionQuote:
+    "Growing together as student developers—one workshop, one conversation, and one shared milestone at a time.",
+};
+
 export const projects: Project[] = [];
 
 export const certificatesData: CertificateItem[] = [
+  {
+    id: "google-student-ambassador-2026-sem2",
+    title: "Selected as Google Student Ambassador",
+    type: "Campus Leadership Recognition",
+    eventName: "Google Student Ambassador Program",
+    symposium: "2026 • Semester 2",
+    category: "Leadership & Community",
+    recipient: "Bansi Jethava",
+    organizer: "Google Student Ambassador Program",
+    date: "2026 (Semester 2)",
+    location: "AVPTI GTU College, Rajkot",
+    officialText:
+      "Selected as a Google Student Ambassador for Semester 2 of 2026, representing AVPTI GTU College, Rajkot, Gujarat.",
+    description:
+      "Selected as a Google Student Ambassador for 2026 Semester 2 to champion student developer learning, community collaboration, and hands-on exploration of Google developer technologies across campus.",
+    skillsDemonstrated: [
+      "Community Leadership",
+      "Technical Advocacy",
+      "Peer Mentorship",
+      "Event Collaboration",
+    ],
+    supporters: [
+      "Google Student Ambassador Program (2026 — Semester 2)",
+      "AVPTI GTU College, Rajkot",
+    ],
+    signatories: [
+      {
+        name: "Google Student Ambassador Program",
+        designation: "2026 Semester 2 Cohort",
+      },
+    ],
+    journeyUrl: "/google-student-ambassador",
+    journeyLabel: "Explore Google Student Ambassador Journey",
+  },
+  {
+    id: "scope-english-skill-enhancement-2026",
+    title: "Certificate — English Skill Enhancement",
+    type: "Government of Gujarat Initiative",
+    eventName: "E-Quiz on English Skill Enhancement",
+    symposium: "SCOPE • Passing Score: 90%",
+    category: "Communication & Proficiency",
+    recipient: "Bansi Jethava",
+    organizer: "SCOPE & Department of Education, Govt. of Gujarat",
+    date: "November 24, 2026",
+    location: "Gujarat, India",
+    officialText:
+      "This Certificate declares that Bansi Jethava has successfully completed E-Quiz on English Skill Enhancement with the passing score of 90% organized by SCOPE. Department of Education appreciates your participation. Certificate ID: OAVJBC-CE000273",
+    description:
+      "Successfully completed the E-Quiz on English Skill Enhancement with a passing score of 90%, organized by SCOPE (Society for Creation of Opportunities through Proficiency in English), Education Department, Government of Gujarat. Certificate ID: OAVJBC-CE000273.",
+    skillsDemonstrated: [
+      "90% Passing Score",
+      "English Proficiency",
+      "Communication Skills",
+      "ID: OAVJBC-CE000273",
+    ],
+    supporters: [
+      "Education Department, Government of Gujarat",
+      "DILIP RANA, IAS — CEO SCOPE & Commissioner of Higher Education",
+    ],
+    signatories: [
+      {
+        name: "DILIP RANA, IAS",
+        designation: "CEO SCOPE & Commissioner of Higher Education (Govt. of Gujarat)",
+      },
+    ],
+    imagePath: "/images/scope-english-certificate.jpg",
+  },
   {
     id: "technoplanet-2025-code-2-web",
     title: "Certificate of Participation",

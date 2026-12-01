@@ -78,6 +78,28 @@ const RULES: MatchRule[] = [
     }),
   },
 
+  // 0b. GOOGLE STUDENT AMBASSADOR
+  {
+    category: "google_student_ambassador",
+    priority: 96,
+    exactPhrases: [
+      "google student ambassador",
+      "tell me about her google student ambassador",
+      "google student ambassador journey",
+      "ambassador",
+    ],
+    anyKeywords: [
+      "google student ambassador",
+      "ambassador",
+      "semester 2",
+      "gsa",
+    ],
+    response: () => ({
+      category: "google_student_ambassador",
+      text: "Bansi Jethava was selected as a Google Student Ambassador for Semester 2 of 2026 at AVPTI GTU College, Rajkot! 🌟 She champions peer learning, web development, and developer community growth on campus.",
+    }),
+  },
+
   // 1. THANKS
   {
     category: "thanks",

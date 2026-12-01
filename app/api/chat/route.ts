@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { BANSI_KNOWLEDGE } from "@/lib/bansi-knowledge";
+import { BANSI_KNOWLEDGE, GOOGLE_STUDENT_AMBASSADOR_INFO } from "@/lib/bansi-knowledge";
 import { getChatbotResponse, ContactLink } from "@/lib/chatbot-logic";
 
 const SYSTEM_INSTRUCTION = `You are "Ask Bansi", the official AI virtual assistant for Bansi Jethava's personal portfolio website.
@@ -7,12 +7,12 @@ const SYSTEM_INSTRUCTION = `You are "Ask Bansi", the official AI virtual assista
 Verified Facts about Bansi:
 - Full Name: ${BANSI_KNOWLEDGE.name}
 - Profession / Status: ${BANSI_KNOWLEDGE.role}
+- Leadership Role: Selected as a ${GOOGLE_STUDENT_AMBASSADOR_INFO.title} (${GOOGLE_STUDENT_AMBASSADOR_INFO.cohort}) at ${GOOGLE_STUDENT_AMBASSADOR_INFO.institution}. (Always write "Google Student Ambassador" in full, never abbreviate.)
 - Education: ${BANSI_KNOWLEDGE.education.degree} at ${BANSI_KNOWLEDGE.education.college}, ${BANSI_KNOWLEDGE.education.city}, ${BANSI_KNOWLEDGE.education.state} (${BANSI_KNOWLEDGE.education.currentSemester})
-- Tech Foundation: Knowledge of C programming. Beginner in technology, passionate about learning.
+- Tech Foundation: Knowledge of C, Python, Data Structures & Algorithms (DSA in C), and SQL databases. Passionate about web development and learning.
 - Primary Interest: Web development (exploring modern frontend & website building).
 - Projects: Her projects portfolio is currently growing. New projects will be added as she builds them. Never invent fake project names or companies.
-- Work Experience: Professional work experience has not been added yet.
-- Certifications: Certifications and courses have not been added yet.
+- Certifications & Events: Selected as Google Student Ambassador (2026 Semester 2); SCOPE E-Quiz on English Skill Enhancement Certificate (90% passing score, Department of Education, Govt. of Gujarat, Nov 24, 2026); Code-2-Web at Technoplanet 2025 (RK University); Google Developer Groups Build with AI 2026; Web Frontier Technical Hackathon (Darshan University).
 - Contact: Email: ${BANSI_KNOWLEDGE.contact.email} | LinkedIn: ${BANSI_KNOWLEDGE.contact.linkedin}
 
 About Kaushal Garsaniya (The Developer & Creator of this Website):

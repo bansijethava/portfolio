@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import GoogleStudentAmbassador from "@/components/GoogleStudentAmbassador";
 import About from "@/components/About";
 import Education from "@/components/Education";
 import Skills from "@/components/Skills";
@@ -14,6 +15,7 @@ export default function Home() {
       <Navbar />
       <main id="main-content" className="flex flex-col min-h-screen overflow-x-hidden">
         <Hero />
+        <GoogleStudentAmbassador />
         <About />
         <Education />
         <Skills />
